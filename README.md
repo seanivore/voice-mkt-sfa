@@ -1,73 +1,47 @@
-# Showcasing SFA Use-Cases 
+# Agentic Workflow Case Studies
 
-## Project Overview 
+The source of `case-studies.august.style`: two case studies of agentic workflows, and the docs for SFA (Single-File Agents), the Python agent framework that ran them.
 
-Showcase impressive work, in an impressive way, using a framework that can easily be repurposed and grown. 
+## What's Inside
 
-### Current Development Focus 
+  + **Case I: AI voice marketing research and implementation**
+    - A home services business (electrical and plumbing) wanted AI voice representatives in Bland AI.
+    - Agents ran seven phases: deep research, research synthesis, targeted voice engineering research, strategy frameworks, voice notation and scripting, personas, and implementation.
+    - The output: conversion strategies by demographic, one unified framework, two personas per strategy, annotated voice scripts, and a one-page notation cheat sheet.
+    - All research cost $4.61.
+    - Two client decks presented it. They live in `seanivore/presentation-decks`.
+  + **Case II: automated marketing plans**
+    - Set up 30 minutes before a call with a business owner, to show what agents could do.
+    - Three short brand briefings (Glossier, Hydro Flask, Jungalow) fed three workflows: a content plan, an email campaign, and Instagram posts.
+    - Draft, review, and revision agents ran each one.
+  + **Building Successful Agents**
+    - How the SFA works: design philosophy, prompt writing, architecture, and technical specifications.
+    - The framework itself is `seanivore/single-file-agents`.
 
-  - Present the SFA via what it has made of value 
-  - Frame the story around what is produced, not the agent tool 
-  - Show my ability to use my resources, which is the SFA 
-  - Highlight my ability to work quickly and create impressive design  
+## Where to Start
 
-### Core Structure
+  - `/ai-voice-marketing-case-study/`: the Case I overview
+  - `/ai-voice-marketing-case-study/research-implementation/writing-guide/notation-cheat-sheet/`: the one-page cheat sheet
+  - `/marketing-content-case-study/`: the Case II overview
+  - `/marketing-content-case-study/content-plan/glossier-content-plan/`: one finished plan
 
-  1. Home page with overall navigation 
-  2. Presentation style deck section 
-  3. Document pages are markdown converted to HTML
-  4. Search and filtering system
+## Run It Locally
 
-## Technical Stack
+Needs Ruby 3.3 and Bundler.
 
-### Frontend
-   - Modern framework (React/Next.js)
-   - Responsive design system
-   - Animation library
-   - State management
-   - Search UI components
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-### Content Management
+Then open `http://127.0.0.1:4000`.
 
-  - Jekyll for static site generation
-  - Markdown processing with front matter
-  - Dynamic routing
-  - Search functionality:
-    - Jekyll search plugin
-    - Tag-based filtering
-    - Category organization
-  - Reference system
+## How It's Built
 
-### Search Implementation
+  - Jekyll 4, with `jekyll-relative-links`, `jekyll-feed`, and `jekyll-seo-tag`. The relative-links plugin turns the pages' internal `.md` links into page URLs at build time.
+  - A custom dark docs theme in `assets/css/`, a sidebar in `_includes/sidebar.html`, and a hand-written homepage in `index.html`.
+  - Hosted on Vercel, which runs `bundle exec jekyll build` and serves `_site/` with trailing-slash URLs.
 
-  1. Add Jekyll search plugin
-  2. Implement front matter for all content
-  3. Create search index
-  4. Build search UI components
-  5. Add filtering system
-  6. Implement results display
-  7. Add search analytics
+## Status
 
-#### Categories, Tags, and Content Types 
-
-**CATEGORIES** (2 per document):
-1. Vocal Engineering
-2. Copywriting
-3. Planning
-4. Coding
-5. Designing
-
-**TAGS** (1 per document):
-1. conceptual
-2. applied
-3. specific
-4. overview
-5. platform
-
-**CONTENT_TYPE** (1-2 per document):
-1. Research
-2. Case Study
-3. Technical
-4. Framework
-5. Reference
-6. Guide 
+Built from March to May 2025, and finished. SFA was retired as agentic tooling became standard in model releases. The site is kept as a record of the work.
