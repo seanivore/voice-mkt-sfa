@@ -262,43 +262,6 @@ Some recent additions or tools that Claude would probably use if they were reall
     },
 ```
 
-### Custom SFA Tool Ideas 
-
-#### Media Processing Tools (right up your alley as a designer! 🎨):
-- Image optimization and resizing tools
-- Color palette extractors
-- Design asset metadata managers
-- SVG manipulation tools
-- Font analyzers
-
-#### Development Tools (for the coding side 💻):
-- Git operation helpers (commit, branch, merge)
-- Code quality checkers
-- Documentation generators
-- Dependency analyzers
-- Test generators
-
-#### Project Management Tools (for keeping things organized 📊):
-- Task trackers and updaters (like your task_reporting tool!)
-- Time tracking tools
-- Resource usage monitors
-- Progress visualizers
-- Team communication helpers
-
-#### Data Processing Tools (for handling information 📈):
-- CSV/JSON/XML parsers
-- Data validators
-- Format converters
-- Data visualization generators
-- Analytics reporters
-
-#### AI/ML Integration Tools (the fun experimental stuff! 🤖):
-- Model performance monitors
-- Prompt template managers
-- Training data processors
-- Output validators
-- Chain-of-thought analyzers
-
 ## Setting Up A SFA Use-Case 
 
 Here's how easy it is to get started with an agent. Since all agent workflows use the same 'SFA', we call the customized tasks 'use-cases'. Recently we had agents put together the [Index of AI Voice Marketing Strategies](/ai-voice-marketing-case-study/index-section-site-map/). They also did all of the research at the pages in that index, as well as synthesized the results into the many reports and example scripts. Our very first use-case was writing targeted resumes and cover letters. Claude had some [thoughts when reading results from the agents work for the very first time](/building-successful-agents/testimonial-job-case-study/). 
