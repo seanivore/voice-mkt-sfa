@@ -49,7 +49,7 @@ The **"[Brand Identity Briefings](/marketing-content-case-study/brand-identity-b
 
 ### Configuration Prompt
 
-The plan for the workflow and what content to produce was placed into a configuration file for each of the workflows. This was shockingly easy. On the human side, all that was needed was explaining to the chat AI what we were generally trying to do, and then providing a copy of the example configuration file. The chat AI used the example configuration file, which is written in JSON code, and was able to produce the workflow files in seconds. 
+The plan for the workflow and what content to produce was placed into a configuration file for each of the workflows. On the human side, all that was needed was explaining to the chat AI what we were generally trying to do, and then providing a copy of the example configuration file. The chat AI used the example configuration file, which is written in JSON code, and was able to produce the workflow files in seconds. 
 
 In this case, in part because of the time crunch, the human did not even provide details. As a case study this made things particularly interesting because we were surprised by the results ourselves. The chat AI planned the following workflows. The setup command uses the configuration files and first creates a 'README' file for each workflow before setting everything else up. Those are included with each below. 
 
@@ -61,7 +61,7 @@ The content plan was the first workflow to be produced. It is a comprehensive pl
 
 2. **[Email Campaign](/marketing-content-case-study/email-blast.md)**
 
-In the content plan the chat AI decided that the agent workflow would use the content plan to produce subsequent pieces of content. This was quite an elegant surprise. The first it detailed to have produced was the email campaign. 
+In the content plan the chat AI decided that the agent workflow would use the content plan to produce subsequent pieces of content. The first it detailed to have produced was the email campaign. 
 
 - [Email Campaign Configuration File](/marketing-content-case-study/email-blast/ai-prompt-configuration-agent.md)
 
@@ -103,25 +103,23 @@ Inside you'll find an overview of the 'brand essence', the primary emotional gut
 
 This was followed by the brand voice guidelines. This was filled with thoughts like 'Like talking to a knowledgeable friend' and 'Every word serves a purpose'. They expressed the importance of 'Using first-person plural ("we") to reinforce community' and 'Employ second-person ("you") to create direct connection'. The tone attributes were also quite spot-on and aligned with the brand essence. The rest of the document included "do's and don't's" which were quite helpful. 
 
-We have to say, we were shocked by the amount of detail in the whole document. The content calender was well thought out and connected all of the branding concepts expressed, through the full two months. They capped the content planning off with "themes for ongoing development" which was genuinely a great touch. After working for a decade in marketing, we can say that this level of detail is not often seen in content planning documents. The information, insights, and tips was endless and the amount of content created that follows was nothing compared to what could have been produced from the planner. 
+The content calendar connects the branding concepts across the full two months. The plan closes with "themes for ongoing development". It holds far more ideas than the email and Instagram content that follows it uses.
 
 If you've used AI you know that two of their most valuable skills is to help with ideation and making sure that plans are comprehensive, not skipping anything that should be included. This was clear when the content planning was followed by KPI measurement defined, coupled with emotional gut checks, and even a refinement process to keep on improving the content as data from analytics was collected. They ended the document with tips for the content creators and gave them a check list. 
 
-Frankly, I'd have loved this kind of detail provided to me when producing the content myself, or when managing content producers and strategists. It was truly impressive. 
-
 **[Email Campaign for Glossier](/marketing-content-case-study/email-blast/glossier-email-campaign.md)**
 
-Honestly, I didn't expect much from the email blast example. I'm rarely impressed with brands when it comes to email marketing, and find that a lot of their success in KPIs is due to high turnover of both content and individuals on the list. Not to mention that most people don't spend the time unsubscribing, and some brands even illegally hide their unsubscribe button. But, much like the content plan, perhaps because of the content plan, the email blast was a success.
+The email campaign was produced from the content plan, as the chat AI's workflow planned.
 
 **[Instagram Post for Glossier](/marketing-content-case-study/instagram-post/glossier-instagram-posts.md)**
 
-We expect what we'd get when working in-house with producers and human strategists. Typically that would be a couple sentences at most for the image, and a pretty basic caption. What we got included an introduction, detailed image description, acceptable captions, and hashtag strategy for each post. It went further than that, the campaign implementation notes had tips for optimal engagement, visual cohesion, and even themes for the posting schedule. 
+A typical in-house brief for a post is a couple of sentences for the image and a basic caption. These came back with an introduction, a detailed image description, captions, and a hashtag strategy for each post. The campaign implementation notes add tips for engagement, visual cohesion, and themes for the posting schedule.
 
-Truly, from years of experience, even if this was just a starting point for a human working at Glossier: Any human would be extremely well set up to succeed with this content plan and email campaign. 
+As a starting point, the content plan and email campaign would give a marketer at Glossier a strong place to begin.
 
 #### Hydro Flask Marketing Campaign 
 
-This time they planned out TikTok and Youtube and even drafted countless posts in the actual content plan. The AI planned cross-channel integration into the strategy. Again, absolutely none of this was provided by the human. We won't completely detail everything here like we did for Glossier. Believe us, it is equally as worth clicking through and reviewing the intricate, well branded, thoughtful planning and descriptions for all parts of the entire marketing campaign. 
+This plan adds TikTok and YouTube, drafts posts inside the content plan itself, and plans cross-channel integration. None of this was provided by the human.
 
 **[Content Plan for Hydro Flask](/marketing-content-case-study/content-plan/hydro-flask-content-plan.md)**
 
@@ -131,15 +129,15 @@ This time they planned out TikTok and Youtube and even drafted countless posts i
 
 #### Jungalow Marketing Campaign 
 
-It was not expected, but the Jungalow content plan was the most comprehensive of the three, and the visual details were incredible. This is incredibly valuable work and if my team had planned this, I would have been extremely impressed, and the pressure would have been on to make sure it was executed flawlessly. 
+The Jungalow content plan was the most comprehensive of the three, with the most detailed visual direction.
 
 **[Content Plan for Jungalow](/marketing-content-case-study/content-plan/jungalow-content-plan.md)**
 
 ## Conclusion 
 
-This was a fun project. It was a great example of how the AI can be used to produce content that is not only high quality, but also aligned with the brand voice and marketing goals. If ever anyone wasn't sure if both quality and quantity could be increased together, this does the trick. 
+This project shows agents producing content aligned with each brand's voice and marketing goals, from very little input.
 
-Again, the biggest takeaway I think was (1) the input information was barely 200 word per brand, (2) these all were more impressive than most humans have handed in after days of work, and this took minutes for the AI agents to create, and most significantly, (3) the idea that this would set up any human working in marketing for some serious success. You could spend a couple days making changes, even if you made a ton of changes everywhere, you'd still come out on top because it is a guide for everything you need and it jump starts the brainstorming. 
+Three takeaways stand out. The input was barely 200 words per brand. The agents produced the plans in minutes. And the result is a starting point a marketer could edit for a couple of days and still come out ahead, because it covers everything a campaign needs and jump-starts brainstorming.
 
 I'd love to hear your thoughts on this project. If you have any questions, please don't hesitate to reach out.
 
