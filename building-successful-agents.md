@@ -306,9 +306,9 @@ strategy plan
 ### Implementation & Integration 
 
 1. **Comprehensive error handling**: Wrap tool functions in try/except blocks
-4. **Agentic autonomy**: When in doubt, provide less control; Claude will build the workflow as they go 
-5. **Shell scripts**: Create executable wrapper scripts; updating JSON updates results  
-6. **Version control**: Keep specification files up to date and repository organized 
+2. **Agentic autonomy**: When in doubt, provide less control; Claude will build the workflow as they go 
+3. **Shell scripts**: Create executable wrapper scripts; updating JSON updates results  
+4. **Version control**: Keep specification files up to date and repository organized 
 
 ### Workflow Adjustment 
 
