@@ -29,7 +29,6 @@ Building off the above note, that leaves all the Markdown > HTML pages in this r
 - Automation Marketing Plan Creation: `https://sfagent.august.style/marketing-content-case-study` 
 
 **Homepage All About SFA Links Section** 
-- Workflow Assessment: `https://sfagent.august.style/building-successful-agents/testimonial-job-case-study` 
 - Design Philosophy: `https://sfagent.august.style/building-successful-agents/best-practice-design-philosophy` 
 - Art of SFA Prompt Writing: `https://sfagent.august.style/building-successful-agents/prompt-writing-professional` 
 - Feature Upgrades: `https://sfagent.august.style/building-successful-agents/recent-agentic-workflow-feature-upgrades` 
@@ -132,8 +131,7 @@ Each directory has a Markdown "Section Page" to be converted into HTML at the sa
 │   ├── prompt-writing-professional.md
 │   ├── recent-agentic-workflow-feature-upgrades.md
 │   ├── sfa-python-architecture.md
-│   ├── technical-specifications.md
-│   └── testimonial-job-case-study.md
+│   └── technical-specifications.md
 ├── CLAUDE.md
 ├── CNAME
 ├── index.html
