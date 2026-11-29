@@ -47,3 +47,5 @@ vendor/
 
 # Editor settings
 .vscode/
+.vercel
+.env*
