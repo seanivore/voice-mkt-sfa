@@ -28,13 +28,6 @@
     /* Simple dark footer */
 }
 
-@font-face {
-    font-family: "gimlet-text-narrow", serif;
-    font-family: "vista-sans", sans-serif;
-    font-family: "agency-fb", sans-serif;
-    src: url("https://use.typekit.net/yrt0pwo.css");
-}
-
 /* Base styles */
 * {
     margin: 0;
