@@ -4,5 +4,12 @@
   "installCommand": "bundle install",
   "buildCommand": "bundle exec jekyll build",
   "outputDirectory": "_site",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/building-successful-agents/testimonial-job-case-study/",
+      "destination": "/building-successful-agents/",
+      "permanent": true
+    }
+  ]
 }
