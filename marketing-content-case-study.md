@@ -39,7 +39,7 @@ This example was set up very quickly. It was a last minute decision put together
 
 ### Context Information 
 
-The **"[Brand Identity Briefings](../../marketing-agent-case-study/brand-identity-briefings.md)"** took less than five minutes to gather. The information found online was pasted directly into text documents and placed in a folder on the computer. Each brand identity overview you can see is very short but informative, the three used have an average of just 210 words. The AI choose the following brands from the list. 
+The **"[Brand Identity Briefings](/marketing-content-case-study/brand-identity-briefings/)"** took less than five minutes to gather. The information found online was pasted directly into text documents and placed in a folder on the computer. Each brand identity overview you can see is very short but informative, the three used have an average of just 210 words. The AI choose the following brands from the list. 
 
 1. Glossier
 2. Hydro Flask
