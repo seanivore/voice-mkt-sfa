@@ -36,3 +36,11 @@ target/
 **/*.rs.bk
 .cargo/
 rusty-tags.vi
+
+# Jekyll and Bundler
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+!Gemfile.lock
