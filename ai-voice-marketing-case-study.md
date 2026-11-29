@@ -122,52 +122,11 @@ All of the research and implementation findings were indexed to make as useful a
 
 - [Exploring the AI Voice Marketing Content](./ai-voice-marketing-case-study/index-section-site-map.md)
 
-## Conclusions 
+## Cost and Time
 
-## Hella Cheap, Hella Fast
+The research ran in two sessions over about two days.
 
-I basically worked from when we ended our call on Tuesday afternoon until now, Wednesday evening. So much of it is once and done. The rest is an enjoyable amount of creative work. 
-
-### Cost 
-
-`$ 4.61` for all research findings on:
-
-- Best-practice strategy for AI voice telemarketing for
-- Home services industry focused; electrical and plumbing 
-- Persona archetypes for voice telephony
-- Script writing guide for voice telephony
-- Voice modulation techniques for Bland AI
-- Script examples for each persona in each strategy
-- Technical guide for using Bland AI
-
-Maybe about `$ 10` spent while doing testing and adjusting what kind of output I wanted from the agents. 
-
-### Time Running the Workflow 
-
-`~6 hours` of time fully focused on copywriting for the prompts.
-
-- 1-2 hours prompt writing for research and synthesis 
-- 3-4 hours prompt writing for implementation 
-
-### Time Building Agents 
-
-`~12 hours` getting bugs out of new tools to handle file size. 
-
-- No move development time until more tools are added 
-- Planning on spending time planning logic for branching workflows
-
-## Quality 
-
-I still cannot get over the quality of the output from the agents. Insightful. AI is just so comprehensive and makes connections that humans literally can't which makes them forever beyond as creative as a human could be. 
-
-The most time I spend on the prompts only increased the quality of the output. They're like little actors and you just set a scene. You should read some of the prompts in the code. Claude was a Hollywood movie star "using what I've learned from my acting career to better the quality of the character in the AI Voice scripts." No joke. Insane. 
-
-## Overview 
-
-So there is a lot more value to be found and the bulk of the hard work is done. And then of course the ideas going forward are endless. I had one of the agents pull all the API information from Bland AI because imagine this: 
-
-- Agents find topical conversation information 
-- Agents keep all strategy up to date and adjust based on testing 
-- Agents write endless scripts 
-- The same agents are put in workflows that work with the features in the tool, making the calls, gathering the information on leads, etc. 
-- Ever looking for next steps you just have one of them analyze everything and come up with best next steps for X goal 
+- `$4.61` for all research findings: best-practice strategy for AI voice telemarketing in home services (electrical and plumbing), persona archetypes, a script writing guide, voice modulation techniques for Bland AI, example scripts for each persona in each strategy, and a technical guide to Bland AI.
+- About `$10` more spent on testing while tuning what the agents produced.
+- About 6 hours writing the prompts: 1–2 hours for research and synthesis, and 3–4 hours for implementation.
+- About 12 hours fixing the agents' new tools for handling large files.
