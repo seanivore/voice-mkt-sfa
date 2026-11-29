@@ -1,8 +1,8 @@
 permalink: pretty
 title: Agentic Workflow Case Studies
-description: Comprehensive research, strategies, and implementation guides. Wait until you see that marketing plan they wrote.
-baseurl: "/"
-url: "https://sfagent.august.style/"
+description: Two agentic workflow case studies, AI voice marketing research and automated marketing plans, with the docs for the Single-File Agent framework behind them.
+baseurl: ""
+url: "https://case-studies.august.style"
 
 # Build settings
 markdown: kramdown
@@ -41,8 +41,16 @@ exclude:
   - .vscode/
   - .cursor/
   - .DS_Store
+  - .bundle/
+  - .jekyll-cache/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - vercel.json
   - README.md
+  - CLAUDE.md
   - LICENSE
+  - assets/docs/brand-text-art.ai
 
 relative_links:
   enabled: true
