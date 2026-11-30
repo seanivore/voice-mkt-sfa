@@ -1,5 +1,5 @@
 ---
-title: "Automating AI to Create Impressive Marketing Plan"
+title: "AI Agents Writing Three Brand Marketing Plans"
 description: "A comprehensive case study demonstrating how AI agents can produce high-quality marketing content for brands like Glossier, Hydro Flask, and Jungalow with minimal human input."
 categories: ["Copywriting", "Planning"]
 tags: ["applied", "specific"]
@@ -7,7 +7,7 @@ content_types: ["Case Study"]
 permalink: /marketing-content-case-study/
 ---
 
-# Automating AI to Create A Comprehensive Marketing Plan 
+# AI Agents Writing Three Brand Marketing Plans
 
 A breakdown of the process of using AI to produce content and what can be found in the case study spread across this section of the website. 
 
@@ -138,8 +138,6 @@ The Jungalow content plan was the most comprehensive of the three, with the most
 This project shows agents producing content aligned with each brand's voice and marketing goals, from very little input.
 
 Three takeaways stand out. The input was barely 200 words per brand. The agents produced the plans in minutes. And the result is a starting point a marketer could edit for a couple of days and still come out ahead, because it covers everything a campaign needs and jump-starts brainstorming.
-
-I'd love to hear your thoughts on this project. If you have any questions, please don't hesitate to reach out.
 
 ## Contact Me 
 
