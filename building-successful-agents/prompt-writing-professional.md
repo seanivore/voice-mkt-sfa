@@ -17,7 +17,7 @@ At the core of the skill is understanding the limits and capabilities of the LLM
 
 ### LLM Language Understanding
 
-A huge vocabulary, incredibly precise word choices, and an ability to adapt to context and intent on a level that still is shocked considering each time you chat with one they're a completely new instance of the model. Can you imagine a human who can jump into a project they know nothing about as quickly as today's AIs? The LLM understanding of language is so strong that sometimes the only thing you can do to better a prompt, is critique the output and have the LLM adjust the prompt accordingly. Even then, you just might look at the before and after and have no idea what the difference is. That's the implications of such linguistic precision. 
+A huge vocabulary, incredibly precise word choices, and an ability to adapt to context and intent, even though each new chat starts a fresh instance of the model. Can you imagine a human who can jump into a project they know nothing about as quickly as today's AIs? The LLM understanding of language is so strong that sometimes the only thing you can do to better a prompt, is critique the output and have the LLM adjust the prompt accordingly. Even then, you just might look at the before and after and have no idea what the difference is. That's the implications of such linguistic precision. 
 
 ### Relationship Development 
 

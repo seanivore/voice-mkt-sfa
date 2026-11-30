@@ -199,7 +199,7 @@ The essentials include:
 
 Claude doesn't need, or want if we're being completely honest, to be told exactly what to do. They don't need to be told what tool to use. Even when they provide us with a couple of options when we're just chatting in the app, the default reply is "You have all the variables you need; if you pause, have a [sequential] think, you'll inevitably come up with a better solution than I could provide." 
 
-Fun fact, or perhaps more of a pro-tip, is that AI is a great role player. There have even been studies showing how if you cheer them on they'll perform better. So back up and give them a little confidence boost. When writing your system prompt, which is variable 'U' in the JSON code above, don't just TELL them what they are. Be a director. Let them be the actor. LLM's understand context better than we could ever understand, so just paint the picture and you'll get better results. 
+AI is a great role player. There have even been studies showing how if you cheer them on they'll perform better. So back up and give them a little confidence boost. When writing your system prompt, which is variable 'U' in the JSON code above, don't just TELL them what they are. Be a director. Let them be the actor. LLM's understand context better than we could ever understand, so just paint the picture and you'll get better results. 
 
 Some recent additions or tools that Claude would probably use if they were really working on a new car company's client workflow: 
 
@@ -268,7 +268,7 @@ Here's how easy it is to get started with an agent. Since all agent workflows us
 
 ### Step 1: Define the Use-Case Variables
 
-The easiest way to do this? Tell Claude over chat what you want to do. Even if you're not very specific, they can generate the JSON for you that has impressive results. Claude came up with this entire case study for using agents to write marketing plans, content, branding, and campaign strategies. It has some [amazing results](/marketing-content-case-study/). 
+The easiest way to do this? Tell Claude over chat what you want to do. Even if you're not very specific, they can generate the JSON for you that has impressive results. Claude came up with this entire case study for using agents to write marketing plans, content, branding, and campaign strategies. See [the results](/marketing-content-case-study/). 
 
 Just explain. And they'll give you a JSON that you take to the next step. 
 
@@ -326,6 +326,4 @@ SFAs can be applied to a wide range of tasks, including:
 - Data processing and summarization
 - Documentation generation
 - Code review and improvement
-- Decision support and ideation 
-
-When you see a video online saying agents are all hype, think of SFA. We'll be here. 
+- Decision support and ideation
